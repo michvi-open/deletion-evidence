@@ -27,3 +27,10 @@ Reports of unacceptable behavior may be sent privately to
 Maintainers are responsible for clarifying standards and may take
 appropriate, proportionate corrective action in response to any behavior
 they deem inappropriate, threatening, or harmful.
+
+## Attribution
+
+The enforcement wording above is adapted from the
+[Contributor Covenant](https://www.contributor-covenant.org/), version 2.1,
+available at
+<https://www.contributor-covenant.org/version/2/1/code_of_conduct/>.
