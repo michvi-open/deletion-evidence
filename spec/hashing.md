@@ -4,13 +4,16 @@ Canonicalization method identifier: `der-ver-canonical-json-v0.1`
 
 ## What hashing does and does not prove
 
-`record_hash` verifies the **integrity of the evidence record** — that its content
-has not changed since the hash was computed, and (for a VER) that it refers to an
-exact, unaltered parent DER.
+`record_hash` lets a reader check the **integrity of the evidence record** — that
+its content has not changed since the hash was computed, and (for a VER) that it
+refers by ID and hash to a specific parent DER.
+
+`record_hash` is not a signature and does not show who produced a record: anyone
+who can edit a record can recompute its hash. A match is meaningful only against a
+hash obtained independently of the record, for example one retained separately.
 
 `record_hash` does **not** independently prove that physical deletion occurred in
-any external system. It proves the record is internally consistent and unaltered,
-nothing more.
+any external system.
 
 ## Canonicalization algorithm
 

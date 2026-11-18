@@ -92,8 +92,8 @@ async function main() {
     walkthrough += `\n## 3. Verifying the link\n\n`;
     walkthrough += `Checking that the parent is a DER and that the VER's \`linked_record_id\` equals its \`record_id\`, then recomputing the parent DER's hash and comparing it to the VER's \`linked_record_hash\`:\n\n`;
     walkthrough += '```\n' + `expected (VER.linked_record_hash): ${link.expected}\n` + `actual   (recomputed DER hash):    ${link.actual}\n` + `linked:  ${link.linked}\n` + '```\n\n';
-    walkthrough += `Because these match, the chain is intact — this VER genuinely refers to this exact, unaltered DER. If the DER's content were changed after the fact, this comparison would fail and the chain would be flagged as broken. See \`tests/hash-linking.test.js\` for the tamper-detection test that exercises this.\n\n`;
-    walkthrough += `## What this does and does not show\n\nThis chain shows that an exception was identified during later review, and that the review record is provably linked to the original DER. It does **not** independently prove what happened in the underlying systems — see \`/spec/deletion-evidence-record.md\` §4.\n`;
+    walkthrough += `Because all three checks pass, this VER refers by ID and hash to this DER exactly as it stands now. If the DER's content were changed after the VER was created, the hash comparison would fail and the chain would be flagged as broken. This shows the two records are consistent, not who created them: anyone able to edit both records could re-seal them consistently. See \`tests/hash-linking.test.js\` for the tamper-detection test that exercises this.\n\n`;
+    walkthrough += `## What this does and does not show\n\nThis chain shows that an exception was identified during later review, and that the review record is linked by ID and hash to the original DER. It does **not** independently prove what happened in the underlying systems — see \`/spec/deletion-evidence-record.md\` §4.\n`;
   }
   fs.writeFileSync(path.join(flagDir, 'WALKTHROUGH.md'), walkthrough);
 

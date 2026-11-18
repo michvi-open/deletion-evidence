@@ -83,8 +83,8 @@ actual   (recomputed DER hash):    3f7cc76ebf5bcde73fe735955552759b12c9546a35e70
 linked:  true
 ```
 
-Because these match, the chain is intact — this VER genuinely refers to this exact, unaltered DER. If the DER's content were changed after the fact, this comparison would fail and the chain would be flagged as broken. See `tests/hash-linking.test.js` for the tamper-detection test that exercises this.
+Because all three checks pass, this VER refers by ID and hash to this DER exactly as it stands now. If the DER's content were changed after the VER was created, the hash comparison would fail and the chain would be flagged as broken. This shows the two records are consistent, not who created them: anyone able to edit both records could re-seal them consistently. See `tests/hash-linking.test.js` for the tamper-detection test that exercises this.
 
 ## What this does and does not show
 
-This chain shows that an exception was identified during later review, and that the review record is provably linked to the original DER. It does **not** independently prove what happened in the underlying systems — see `/spec/deletion-evidence-record.md` §4.
+This chain shows that an exception was identified during later review, and that the review record is linked by ID and hash to the original DER. It does **not** independently prove what happened in the underlying systems — see `/spec/deletion-evidence-record.md` §4.

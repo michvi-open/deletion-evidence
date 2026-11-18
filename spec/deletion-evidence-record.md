@@ -56,9 +56,11 @@ It does **not** provide **independent proof that every physical copy of the
 underlying data was actually destroyed**.
 
 Cryptographic hashing (see `/spec/hashing.md`) establishes the **integrity of the
-evidence record itself** — that its content has not been altered since it was
-recorded, and that a Verification/Exception Record is provably linked to the exact
-parent record it refers to. It does **not**, and cannot, independently verify that
+evidence record itself** — that its content has not been altered since its hash
+was computed, and that a Verification/Exception Record names, by ID and hash, the
+exact parent record it refers to. It does not show who created a record: anyone
+able to edit a record can recompute its hash (see `/spec/hashing.md`). It does
+**not**, and cannot, independently verify that
 data was physically deleted in the external systems the record describes. That
 remains a matter of the recording party's own controls, attestations, and — where
 relevant — independent audit.

@@ -81,9 +81,12 @@ This project is **not**:
 ### The central distinction
 
 DER/VER records **recorded evidence of an asserted/executed deletion
-action**. Cryptographic hashing verifies the **integrity of the evidence
-record itself** — that it hasn't been altered, and that a VER is provably
-linked to the exact parent DER it claims. It does **not**, and cannot,
+action**. Cryptographic hashing lets anyone check the **integrity of the
+evidence record itself** — that its content matches its `record_hash`, and
+that a VER names its parent DER by the parent's ID and current hash. A hash
+is not a signature: anyone who can edit a record can recompute its hash, so a
+match shows the record is unchanged only relative to a hash obtained
+independently of the record. It does **not**, and cannot,
 independently prove that data was physically deleted in the external
 systems the record describes. See [`/spec/deletion-evidence-record.md`](spec/deletion-evidence-record.md)
 §4 for the full statement.

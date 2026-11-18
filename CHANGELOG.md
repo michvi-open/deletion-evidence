@@ -27,6 +27,19 @@ follows [Keep a Changelog](https://keepachangelog.com/).
   walkthrough now list all three link checks; the verification steps
   previously described the hash comparison only.
 
+### Documentation
+
+- `LICENSE-CC0` scope paragraph: `dataset/generate.js` is code under
+  `LICENSE` (Apache-2.0), as the README already stated; the paragraph says
+  that permissions given for copies obtained under the earlier wording are
+  not withdrawn. An unresolved status note was removed. Licence texts are
+  unchanged.
+- README, `spec/hashing.md`, `spec/deletion-evidence-record.md` and the
+  flagship walkthrough no longer describe a matching hash as proof that a
+  record is unaltered or "provably linked". A hash is not a signature:
+  anyone who can edit a record can recompute it, so a match is meaningful
+  only against a hash obtained independently.
+
 No change to the schemas, record format, canonicalization, hashing, the
 dataset or the examples. Existing records and their `record_hash` values are
 unaffected.
