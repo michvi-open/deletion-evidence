@@ -1,0 +1,11 @@
+{
+  "_note": "Inert test data. These strings are HTML-injection probes used only as JSON values/keys in regression tests; they must always render as escaped text. Each sets window.__derXss if it ever executes.",
+  "payloads": [
+    "<img src=x onerror=\"window.__derXss=1\">",
+    "<svg onload=window.__derXss=1>",
+    "\"><script>window.__derXss=1</script>",
+    "'><iframe srcdoc='<script>parent.__derXss=1</script>'>",
+    "</code></li></ul><a href=\"javascript:window.__derXss=1\">x</a>",
+    "&lt;b&gt;already-escaped&lt;/b&gt;"
+  ]
+}
