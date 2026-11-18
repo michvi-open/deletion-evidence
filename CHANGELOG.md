@@ -23,6 +23,9 @@ follows [Keep a Changelog](https://keepachangelog.com/).
   It now also requires `linked_record_id` to equal the parent's `record_id`
   and the parent's `record_type` to be `DER`. The return shape
   (`linked`, `expected`, `actual`) is unchanged.
+- `spec/hashing.md` ("Record linking"), the README and the flagship
+  walkthrough now list all three link checks; the verification steps
+  previously described the hash comparison only.
 
 No change to the schemas, record format, canonicalization, hashing, the
 dataset or the examples. Existing records and their `record_hash` values are

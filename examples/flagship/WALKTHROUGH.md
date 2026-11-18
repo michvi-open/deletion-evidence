@@ -75,7 +75,7 @@ This is the canonical worked example referenced from the README. It shows a mult
 
 ## 3. Verifying the link
 
-Recomputing the parent DER's hash and comparing it to the VER's `linked_record_hash`:
+Checking that the parent is a DER and that the VER's `linked_record_id` equals its `record_id`, then recomputing the parent DER's hash and comparing it to the VER's `linked_record_hash`:
 
 ```
 expected (VER.linked_record_hash): 3f7cc76ebf5bcde73fe735955552759b12c9546a35e7029611f24a7cf7c44436

@@ -174,10 +174,11 @@ console.log(validateDER(sealed));        // { valid: true, errors: [] }
 See [`/spec/hashing.md`](spec/hashing.md) for the full canonicalization
 algorithm and fixed, reproducible test vectors. In short: sort all keys
 recursively, strip the record's own `record_hash` field, serialize with no
-whitespace, SHA-256 the UTF-8 bytes, lowercase hex. A VER's
-`linked_record_hash` must equal the parent DER's freshly-recomputed hash —
-if it doesn't, the chain is broken (altered parent, or a link that was
-never genuine). See `examples/flagship/WALKTHROUGH.md` for a fully worked
+whitespace, SHA-256 the UTF-8 bytes, lowercase hex. A VER is linked to its
+parent only if the parent is a DER, the VER's `linked_record_id` equals the
+parent's `record_id`, and the VER's `linked_record_hash` equals the parent
+DER's freshly-recomputed hash — if any of these fails, the chain is broken
+(altered parent, wrong parent, or a link that was never genuine). See `examples/flagship/WALKTHROUGH.md` for a fully worked
 example, and `examples/negative/inv-ver-tampered-parent-link.json` for a
 record that is schema-valid but fails link verification on purpose.
 

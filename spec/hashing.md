@@ -46,13 +46,17 @@ A VER pins its parent by recording both:
 - `linked_record_hash` — the parent DER's `record_hash` **at the moment the VER was
   created**.
 
-To verify a chain:
+To verify a chain, check all of the following:
 
-1. Recompute the parent DER's `record_hash` using the algorithm above.
-2. Compare it to the VER's `linked_record_hash`.
-3. If they differ, the parent DER has been altered since the VER was created (or the
-   VER is not genuinely linked to that DER). Treat the chain as **broken** and flag
-   it — do not silently accept it.
+1. The parent record's `record_type` is `DER`.
+2. The VER's `linked_record_id` equals the parent DER's `record_id`.
+3. Recompute the parent DER's `record_hash` using the algorithm above and compare it
+   to the VER's `linked_record_hash`.
+
+If any check fails, treat the chain as **broken** and flag it — do not silently
+accept it. A hash mismatch means the parent DER has been altered since the VER was
+created, or the VER is not genuinely linked to that DER. An ID or record-type
+mismatch means the VER does not refer to that record.
 
 ## Test vectors
 
