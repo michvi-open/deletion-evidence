@@ -1,5 +1,5 @@
 {
-  "record_id": "der-00198",
+  "record_id": "der-00198-c1",
   "record_type": "DER",
   "schema_version": "0.1.0",
   "timestamp": "2026-08-25T12:32:55Z",
@@ -20,7 +20,7 @@
   },
   "execution": {
     "execution_status": "PARTIAL",
-    "executed_at": "2026-08-25T12:58:30Z",
+    "executed_at": "2026-08-25T12:07:20Z",
     "execution_method_declaration": "Deletion/data-exit executed via standard operational workflow declaration (synthetic).",
     "systems_completed": [
       "analytics-platform-01"
@@ -40,6 +40,6 @@
       "ticket-000198"
     ],
     "canonicalization_method": "der-ver-canonical-json-v0.1",
-    "record_hash": "aa7faed82ea5574ff33d9d4ea28157b2a2f13236d6c73d6a751a332f8986424c"
+    "record_hash": "6a3ee9a69f20e188cbfb52612ab75941338137097d8971f1aa1559f0d99a6e29"
   }
 }

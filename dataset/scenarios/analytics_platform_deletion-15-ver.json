@@ -1,8 +1,8 @@
 {
-  "record_id": "ver-00063",
+  "record_id": "ver-00063-c1",
   "record_type": "VER",
   "schema_version": "0.1.0",
-  "timestamp": "2026-08-23T13:19:45Z",
+  "timestamp": "2026-08-28T04:52:31Z",
   "linked_record_id": "der-00063",
   "linked_record_hash": "e0a07f72182d9c89527a8fd2917135486f42891ee70896d5cda3f2b219512890",
   "verification_type": "periodic_review",
@@ -10,11 +10,11 @@
   "subprocessor_update": "Subprocessor deletion confirmation still outstanding at time of review (synthetic).",
   "evidence_metadata": {
     "recorded_by_reference": "reviewer-ref-358922d",
-    "recorded_at": "2026-08-24T07:45:40Z",
+    "recorded_at": "2026-08-27T10:26:36Z",
     "evidence_references": [
       "review-000063"
     ],
     "canonicalization_method": "der-ver-canonical-json-v0.1",
-    "record_hash": "fd1195676ac6311423acd3158535eb39f07dc4c5778e10373df2bde6f005235a"
+    "record_hash": "b7e9fb658d8c8870b2b38ebaac0c3069f2497e4181a6cd1adc7d5be168d7fca3"
   }
 }

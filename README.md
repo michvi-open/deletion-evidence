@@ -206,6 +206,16 @@ deliberately invalid fixtures for validator testing. See
 reproducible) generator. **Every record is entirely synthetic** — no real
 customer data, no real personal data, no Michvi confidential material.
 
+The dataset is versioned separately from the schema (`dataset_version` in the
+manifest). Dataset 0.1.1 corrects chronology defects in dataset 0.1.0: 4 DERs
+were recorded before their own execution, and 176 VERs were dated before the
+parent DER whose hash they pin. The 180 corrected records have new record IDs
+ending in `-c1` and new hashes, and each VER's `linked_record_id` and
+`linked_record_hash` point at its corrected parent; the other 323 records are
+unchanged. Dataset 0.1.0 should not be used as a conformance reference.
+`tests/dataset-chronology.test.js` checks the dataset, the examples and the
+reference-app demos for these defects.
+
 ## Reference app
 
 [`reference-app/`](reference-app/) — open `index.html` directly, no server

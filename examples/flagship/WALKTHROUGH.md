@@ -53,7 +53,7 @@ This is the canonical worked example referenced from the README. It shows a mult
 
 # Verification / Exception Record
 
-`ver-00289` · schema v0.1.0 · recorded 2026-08-23T00:14:49Z
+`ver-00289-c1` · schema v0.1.0 · recorded 2026-08-28T05:31:07Z
 
 ## Linkage
 
@@ -68,10 +68,10 @@ This is the canonical worked example referenced from the README. It shows a mult
 ## Evidence metadata
 
 - **Recorded by ref:** reviewer-ref-415ee77
-- **Recorded at:** 2026-08-25T01:05:49Z
+- **Recorded at:** 2026-08-26T04:40:07Z
 - **Evidence references:** review-000289
 - **Canonicalization method:** der-ver-canonical-json-v0.1
-- **Record hash (SHA-256):** e468262c8551e59df413f0d342a8510a747c829415e781346ac616918e13ecbe
+- **Record hash (SHA-256):** e70a8760ab7c1793a2238241e63e9adcab7abbf771f45366aea3d24a7ac3fa34
 
 ## 3. Verifying the link
 

@@ -1,8 +1,8 @@
 {
-  "record_id": "ver-00136",
+  "record_id": "ver-00136-c1",
   "record_type": "VER",
   "schema_version": "0.1.0",
-  "timestamp": "2026-08-24T12:10:07Z",
+  "timestamp": "2026-08-27T04:04:47Z",
   "linked_record_id": "der-00136",
   "linked_record_hash": "11dfae5cf0121f206a594bcb7b317b59274fed3b78a6a691cf1c562ebaed0832",
   "verification_type": "data_subject_follow_up",
@@ -11,11 +11,11 @@
   "exception_reason": "Residual/exception condition identified during verification (synthetic).",
   "evidence_metadata": {
     "recorded_by_reference": "reviewer-ref-1805a8a",
-    "recorded_at": "2026-08-23T11:31:50Z",
+    "recorded_at": "2026-08-28T04:43:04Z",
     "evidence_references": [
       "review-000136"
     ],
     "canonicalization_method": "der-ver-canonical-json-v0.1",
-    "record_hash": "ee00f2ce3f32a33a830544a9147721955f36ad5d44455b06056c0ceca78c4314"
+    "record_hash": "941a58f0bd460a1d338ab8299ad4697795d6ad24af7391a25eccc30a4916de66"
   }
 }

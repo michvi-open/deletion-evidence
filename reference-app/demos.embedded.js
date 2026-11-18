@@ -64,10 +64,10 @@
       }
     },
     "ver": {
-      "record_id": "ver-00001",
+      "record_id": "ver-00001-c1",
       "record_type": "VER",
       "schema_version": "0.1.0",
-      "timestamp": "2026-08-21T21:41:19Z",
+      "timestamp": "2026-08-28T04:50:05Z",
       "linked_record_id": "der-00001",
       "linked_record_hash": "73377fd921fe58bb85005654396fd0e6b2bf579cd99fa88c37c9ab640f755c7d",
       "verification_type": "periodic_review",
@@ -76,12 +76,12 @@
       "exception_reason": "Residual/exception condition identified during verification (synthetic).",
       "evidence_metadata": {
         "recorded_by_reference": "reviewer-ref-4d4bad7",
-        "recorded_at": "2026-08-22T02:41:36Z",
+        "recorded_at": "2026-08-27T23:49:48Z",
         "evidence_references": [
           "review-000001"
         ],
         "canonicalization_method": "der-ver-canonical-json-v0.1",
-        "record_hash": "499fa021cf80d5e0717e2f790fb60185e82cd0e07e76d122e87552468a77a1cb"
+        "record_hash": "fb3520cffe28dfc2657f8dca9f2e048e3afbe5674a3a1c364d7684431da82236"
       }
     }
   },
@@ -139,7 +139,7 @@
       }
     },
     "ver": {
-      "record_id": "ver-00129",
+      "record_id": "ver-00129-c1",
       "record_type": "VER",
       "schema_version": "0.1.0",
       "timestamp": "2026-08-26T01:06:27Z",
@@ -151,12 +151,12 @@
       "exception_reason": "Residual/exception condition identified during verification (synthetic).",
       "evidence_metadata": {
         "recorded_by_reference": "reviewer-ref-1303857",
-        "recorded_at": "2026-08-25T08:01:19Z",
+        "recorded_at": "2026-08-25T11:46:37Z",
         "evidence_references": [
           "review-000129"
         ],
         "canonicalization_method": "der-ver-canonical-json-v0.1",
-        "record_hash": "a918818ffb876b5a4a1734ab733897e6251198871d3821edb6645edf35bd7983"
+        "record_hash": "6debfc2b60f29ff4db7d9f87490d9c91c0e60eee5d6214e4f75884586910bb04"
       }
     }
   },
@@ -213,10 +213,10 @@
       }
     },
     "ver": {
-      "record_id": "ver-00241",
+      "record_id": "ver-00241-c1",
       "record_type": "VER",
       "schema_version": "0.1.0",
-      "timestamp": "2026-08-24T00:31:01Z",
+      "timestamp": "2026-08-28T11:42:47Z",
       "linked_record_id": "der-00241",
       "linked_record_hash": "b15d437248b7005f49423bace7c4594c77634d673a9e6404c8756ac2da3219be",
       "verification_type": "subprocessor_confirmation",
@@ -225,12 +225,12 @@
       "exception_reason": "Residual/exception condition identified during verification (synthetic).",
       "evidence_metadata": {
         "recorded_by_reference": "reviewer-ref-3c7a87",
-        "recorded_at": "2026-08-24T00:29:55Z",
+        "recorded_at": "2026-08-28T11:43:53Z",
         "evidence_references": [
           "review-000241"
         ],
         "canonicalization_method": "der-ver-canonical-json-v0.1",
-        "record_hash": "f4e0abdfa04bda6ad83aea760691b365c6cd510396a0d9861fbdd5265b0f79d8"
+        "record_hash": "cd30fd2023f63e3b724ffa635e0ce1166ef7d57973b63228c142c912ca294d37"
       }
     }
   },
@@ -367,22 +367,22 @@
       }
     },
     "ver": {
-      "record_id": "ver-00289",
+      "record_id": "ver-00289-c1",
       "record_type": "VER",
       "schema_version": "0.1.0",
-      "timestamp": "2026-08-23T00:14:49Z",
+      "timestamp": "2026-08-28T05:31:07Z",
       "linked_record_id": "der-00289",
       "linked_record_hash": "3f7cc76ebf5bcde73fe735955552759b12c9546a35e7029611f24a7cf7c44436",
       "verification_type": "internal_QA_review",
       "verification_status": "CONFIRMED",
       "evidence_metadata": {
         "recorded_by_reference": "reviewer-ref-415ee77",
-        "recorded_at": "2026-08-25T01:05:49Z",
+        "recorded_at": "2026-08-26T04:40:07Z",
         "evidence_references": [
           "review-000289"
         ],
         "canonicalization_method": "der-ver-canonical-json-v0.1",
-        "record_hash": "e468262c8551e59df413f0d342a8510a747c829415e781346ac616918e13ecbe"
+        "record_hash": "e70a8760ab7c1793a2238241e63e9adcab7abbf771f45366aea3d24a7ac3fa34"
       }
     }
   },
@@ -439,10 +439,10 @@
       }
     },
     "ver": {
-      "record_id": "ver-00273",
+      "record_id": "ver-00273-c1",
       "record_type": "VER",
       "schema_version": "0.1.0",
-      "timestamp": "2026-08-25T08:13:46Z",
+      "timestamp": "2026-08-27T01:37:36Z",
       "linked_record_id": "der-00273",
       "linked_record_hash": "3206eb6b5738c1263fa808c2a77b5fe1139f7bdf7ee3e7f10bf1361363f4f9b2",
       "verification_type": "internal_QA_review",
@@ -450,12 +450,12 @@
       "review_note": "Original DER execution_status corrected following follow-up review (synthetic).",
       "evidence_metadata": {
         "recorded_by_reference": "reviewer-ref-d0d227",
-        "recorded_at": "2026-08-25T14:18:50Z",
+        "recorded_at": "2026-08-26T19:32:32Z",
         "evidence_references": [
           "review-000273"
         ],
         "canonicalization_method": "der-ver-canonical-json-v0.1",
-        "record_hash": "0ada133f0e01da2e18932cb4b66e555992d6cc7fc3c90d55a3234b7c68f03df5"
+        "record_hash": "c90fb2eb48fe0da6e678523485a52e865af30a0771a10dcf4ad3f53f37e38852"
       }
     }
   }

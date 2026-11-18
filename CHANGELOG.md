@@ -27,7 +27,40 @@ follows [Keep a Changelog](https://keepachangelog.com/).
   walkthrough now list all three link checks; the verification steps
   previously described the hash comparison only.
 
+### Dataset 0.1.1
+
+- `dataset/generate.js` drew some timestamps independently of the ones they
+  depend on. In dataset 0.1.0, 4 DERs (`der-00037`, `der-00086`, `der-00198`,
+  `der-00304`) were recorded before their own `executed_at`, and 176 of 183
+  VERs had a `timestamp` or `evidence_metadata.recorded_at` earlier than their
+  parent DER's, although a VER pins the parent's hash at the moment it is
+  created. The generator now reflects such a drawn time to the same distance
+  on the correct side of the time it depends on; it draws the same
+  pseudo-random values as before, so the other 323 records are byte-for-byte
+  unchanged.
+- The 180 corrected records have new record IDs with the suffix `-c1` and new
+  `record_hash` values, and each VER's `linked_record_id` and
+  `linked_record_hash` point at its corrected parent. No 0.1.0 record ID is
+  reused for different content. The manifest now carries `dataset_version`
+  (`0.1.1`) and a count of corrected records.
+- Regenerated from the corrected dataset: `examples/positive/ver.json`,
+  `examples/flagship/ver.json`, `examples/flagship/WALKTHROUGH.md` and
+  `reference-app/demos.embedded.js`. Invalid fixtures, test vectors and all
+  example DERs are unchanged.
+- New `tests/dataset-chronology.test.js` checks the dataset, the examples and
+  the demos for these chronology and linkage defects, and that the dataset is
+  reproduced by its generator.
+- Not changed: one COMPLETE DER (`der-00189`) has `legal_hold: true`. The
+  schema describes `legal_hold` as applying to "any part of the scoped data",
+  and that record also declares a residual copy under a retention exception,
+  so the combination is not treated as invalid.
+- Dataset 0.1.0 should not be used as a conformance reference; copies already
+  distributed are unaffected by this change.
+
 ### Documentation
+
+- `CODE_OF_CONDUCT.md`: added an attribution section, because its enforcement
+  sentence is adapted from the Contributor Covenant, version 2.1.
 
 - `LICENSE-CC0` scope paragraph: `dataset/generate.js` is code under
   `LICENSE` (Apache-2.0), as the README already stated; the paragraph says

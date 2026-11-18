@@ -1,5 +1,5 @@
 {
-  "record_id": "ver-00217",
+  "record_id": "ver-00217-c1",
   "record_type": "VER",
   "schema_version": "0.1.0",
   "timestamp": "2026-08-26T22:34:10Z",
@@ -10,11 +10,11 @@
   "subprocessor_update": "Subprocessor deletion confirmation still outstanding at time of review (synthetic).",
   "evidence_metadata": {
     "recorded_by_reference": "reviewer-ref-445a18f",
-    "recorded_at": "2026-08-25T20:25:57Z",
+    "recorded_at": "2026-08-26T21:49:49Z",
     "evidence_references": [
       "review-000217"
     ],
     "canonicalization_method": "der-ver-canonical-json-v0.1",
-    "record_hash": "a7edd0b5e313aa00833bb571ebef7828227bbbace5452f06329447ff39226933"
+    "record_hash": "7504036114a22a54e14ce082fa25c84fbc6b2b5f8d29ef5013c4e7a4de097ceb"
   }
 }

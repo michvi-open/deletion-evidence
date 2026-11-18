@@ -1,5 +1,5 @@
 {
-  "record_id": "der-00037",
+  "record_id": "der-00037-c1",
   "record_type": "DER",
   "schema_version": "0.1.0",
   "timestamp": "2026-08-25T13:28:12Z",
@@ -21,7 +21,7 @@
   },
   "execution": {
     "execution_status": "EXCEPTION",
-    "executed_at": "2026-08-25T16:55:31Z",
+    "executed_at": "2026-08-25T10:00:53Z",
     "execution_method_declaration": "Deletion/data-exit executed via standard operational workflow declaration (synthetic).",
     "systems_completed": [
       "crm-system-01"
@@ -43,6 +43,6 @@
       "ticket-000037"
     ],
     "canonicalization_method": "der-ver-canonical-json-v0.1",
-    "record_hash": "e7d7616884b26dfd60d4e8d7d854729b56454e2a68181085544cb6fbad9a18bb"
+    "record_hash": "86f679495720fdf67df25b4c403fca309d61160832669ef0a0432ba45e285ae4"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "record_id": "ver-00155",
+  "record_id": "ver-00155-c1",
   "record_type": "VER",
   "schema_version": "0.1.0",
   "timestamp": "2026-08-26T03:48:01Z",
@@ -11,11 +11,11 @@
   "exception_reason": "Residual/exception condition identified during verification (synthetic).",
   "evidence_metadata": {
     "recorded_by_reference": "reviewer-ref-5c1ca39",
-    "recorded_at": "2026-08-21T15:38:58Z",
+    "recorded_at": "2026-08-28T20:39:42Z",
     "evidence_references": [
       "review-000155"
     ],
     "canonicalization_method": "der-ver-canonical-json-v0.1",
-    "record_hash": "cc69e8eefa7f99e59bb3d5ceb2ebe7198ed734958eaa5e4a32415505bfbeacd9"
+    "record_hash": "af3cc8373e33875c9fe2b0ccc437bd62336f663fcf256041d154927041e732be"
   }
 }

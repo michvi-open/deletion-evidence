@@ -68,6 +68,35 @@ function pseudoRef(prefix, n) {
 }
 
 // ---------------------------------------------------------------------------
+// Dataset 0.1.1 chronology corrections.
+//
+// Dataset 0.1.0 drew some timestamps independently of the ones they depend on,
+// so 4 DERs were recorded before their own execution and 176 VERs were dated
+// before the parent DER whose hash they pin. The corrections below draw exactly
+// the same pseudo-random values as before (so every record that was already
+// consistent is reproduced byte for byte) and then reflect a drawn instant that
+// falls on the wrong side of its reference instant to the same distance on the
+// right side. Records changed this way get CORRECTION_SUFFIX on their record_id,
+// so no 0.1.0 record ID is reused for different content.
+// ---------------------------------------------------------------------------
+const DATASET_VERSION = '0.1.1';
+const CORRECTION_SUFFIX = '-c1';
+
+const toIso = (ms) => new Date(ms).toISOString().replace(/\.\d{3}Z$/, 'Z');
+
+/** Returns `drawn` if it is not earlier than `floor`; otherwise reflects it to after `floor`. */
+function notBefore(drawn, floor) {
+  const d = Date.parse(drawn), f = Date.parse(floor);
+  return d >= f ? drawn : toIso(f + (f - d));
+}
+
+/** Returns `drawn` if it is not later than `ceiling`; otherwise reflects it to before `ceiling`. */
+function notAfter(drawn, ceiling) {
+  const d = Date.parse(drawn), c = Date.parse(ceiling);
+  return d <= c ? drawn : toIso(c - (d - c));
+}
+
+// ---------------------------------------------------------------------------
 // Synthetic vocabularies for scope content (all generic — no real vendors,
 // no real organizations, no real people).
 // ---------------------------------------------------------------------------
@@ -149,13 +178,17 @@ function buildDER(family, idx, globalIdx) {
 
   const processors = family.withProcessors ? pickSome(PROCESSOR_POOL, 1, 2) : [];
   const requestedAt = isoDate(20, 90);
-  const executedAt = execStatus === 'PENDING' || execStatus === 'FAILED' ? null : isoDate(1, 19);
+  const drawnExecutedAt = execStatus === 'PENDING' || execStatus === 'FAILED' ? null : isoDate(1, 19);
   const recordedAt = isoDate(0, 1);
+  // A DER states the execution status at the time it was recorded, so it cannot
+  // be recorded before the execution it describes.
+  const executedAt = drawnExecutedAt === null ? null : notAfter(drawnExecutedAt, recordedAt);
+  const corrected = executedAt !== drawnExecutedAt;
   const residualDeclared = family.forceResidual ? true : rand() < 0.12;
   const legalHold = execStatus === 'LEGAL_HOLD' ? true : rand() < 0.05;
 
   const der = {
-    record_id: padId('der', globalIdx, 5),
+    record_id: padId('der', globalIdx, 5) + (corrected ? CORRECTION_SUFFIX : ''),
     record_type: 'DER',
     schema_version: '0.1.0',
     timestamp: recordedAt,
@@ -223,6 +256,17 @@ function buildVER(family, der, globalIdx) {
       record_hash: '0'.repeat(64),
     },
   };
+  // A VER pins the parent DER's hash "at the moment the VER was created", so it
+  // cannot be created or recorded before that DER.
+  const drawnTimestamp = ver.timestamp;
+  const drawnRecordedAt = ver.evidence_metadata.recorded_at;
+  ver.timestamp = notBefore(drawnTimestamp, der.timestamp);
+  ver.evidence_metadata.recorded_at = notBefore(drawnRecordedAt, der.evidence_metadata.recorded_at);
+  // A VER also changes when its parent DER was corrected (new parent ID and hash).
+  const corrected = ver.timestamp !== drawnTimestamp ||
+    ver.evidence_metadata.recorded_at !== drawnRecordedAt ||
+    der.record_id.endsWith(CORRECTION_SUFFIX);
+  if (corrected) ver.record_id += CORRECTION_SUFFIX;
   return ver;
 }
 
@@ -237,7 +281,7 @@ async function main() {
   fs.mkdirSync(OUT_DIR, { recursive: true });
   fs.mkdirSync(INVALID_DIR, { recursive: true });
 
-  const manifest = { schema_version: '0.1.0', generated_from: 'dataset/generate.js', families: [], scenarios: [], invalid: [] };
+  const manifest = { schema_version: '0.1.0', dataset_version: DATASET_VERSION, generated_from: 'dataset/generate.js', families: [], scenarios: [], invalid: [] };
   let globalIdx = 0;
 
   for (const family of FAMILIES) {
@@ -408,6 +452,11 @@ async function main() {
   manifest.total_der = manifest.scenarios.length;
   manifest.total_ver = manifest.scenarios.filter((s) => s.has_ver).length;
   manifest.total_invalid_examples = manifest.invalid.length;
+  manifest.corrected_records = {
+    note: `Dataset ${DATASET_VERSION} corrects chronology defects in dataset 0.1.0. Records whose timestamps were corrected, and VERs whose parent DER was corrected, have record_id suffix "${CORRECTION_SUFFIX}".`,
+    der: manifest.scenarios.filter((s) => s.der_record_id.endsWith(CORRECTION_SUFFIX)).length,
+    ver: manifest.scenarios.filter((s) => s.has_ver && s.ver_record_id.endsWith(CORRECTION_SUFFIX)).length,
+  };
   manifest.note = 'All records are entirely synthetic. No real customer data, personal data, or Michvi confidential material is present in this dataset.';
 
   fs.writeFileSync(MANIFEST_PATH, JSON.stringify(manifest, null, 2) + '\n');

@@ -1,8 +1,8 @@
 {
-  "record_id": "ver-00046",
+  "record_id": "ver-00046-c1",
   "record_type": "VER",
   "schema_version": "0.1.0",
-  "timestamp": "2026-08-23T03:07:23Z",
+  "timestamp": "2026-08-28T06:30:57Z",
   "linked_record_id": "der-00046",
   "linked_record_hash": "085598e32ca1c4582fa3ee69850a535bb9223e457511ed01bcc7de9f6aca5e5f",
   "verification_type": "internal_QA_review",
@@ -14,6 +14,6 @@
       "review-000046"
     ],
     "canonicalization_method": "der-ver-canonical-json-v0.1",
-    "record_hash": "ebf69bf71bc9494dac5752b5b980dd2f98fb0ea0627e9be48159b5748ef6a58d"
+    "record_hash": "629e2af58f9e49270173ed688a55e9641d4e07d07d09c0cd9622cf6d7b4ff32b"
   }
 }

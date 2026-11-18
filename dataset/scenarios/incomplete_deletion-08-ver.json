@@ -1,5 +1,5 @@
 {
-  "record_id": "ver-00200",
+  "record_id": "ver-00200-c1",
   "record_type": "VER",
   "schema_version": "0.1.0",
   "timestamp": "2026-08-25T16:45:32Z",
@@ -10,11 +10,11 @@
   "review_note": "Original DER execution_status corrected following follow-up review (synthetic).",
   "evidence_metadata": {
     "recorded_by_reference": "reviewer-ref-2a909ca",
-    "recorded_at": "2026-08-25T06:42:59Z",
+    "recorded_at": "2026-08-25T11:40:45Z",
     "evidence_references": [
       "review-000200"
     ],
     "canonicalization_method": "der-ver-canonical-json-v0.1",
-    "record_hash": "e598074b00514f233526d76bdbebcdfd8233c6d6a776db7c0b51e78e90c058bf"
+    "record_hash": "5b476acf888abc976e7977686f72c9c8389f5a51f304f507931eed2ad1285eca"
   }
 }

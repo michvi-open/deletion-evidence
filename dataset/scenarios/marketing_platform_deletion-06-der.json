@@ -1,5 +1,5 @@
 {
-  "record_id": "der-00086",
+  "record_id": "der-00086-c1",
   "record_type": "DER",
   "schema_version": "0.1.0",
   "timestamp": "2026-08-25T18:09:48Z",
@@ -24,7 +24,7 @@
   },
   "execution": {
     "execution_status": "UNVERIFIED",
-    "executed_at": "2026-08-25T23:02:43Z",
+    "executed_at": "2026-08-25T13:16:53Z",
     "execution_method_declaration": "Deletion/data-exit executed via standard operational workflow declaration (synthetic).",
     "systems_completed": [
       "marketing-platform-email-02"
@@ -45,6 +45,6 @@
       "ticket-000086"
     ],
     "canonicalization_method": "der-ver-canonical-json-v0.1",
-    "record_hash": "0c18381ef8a35958d79b76d3134dbaeafce98843c4919073bb83fec4b007d003"
+    "record_hash": "5dbde66972f42c5a253f0effbcd3f98aacf137534c91a3ee3cd572d143c5b7c4"
   }
 }

@@ -1,8 +1,8 @@
 {
-  "record_id": "ver-00279",
+  "record_id": "ver-00279-c1",
   "record_type": "VER",
   "schema_version": "0.1.0",
-  "timestamp": "2026-08-24T04:23:20Z",
+  "timestamp": "2026-08-26T08:46:42Z",
   "linked_record_id": "der-00279",
   "linked_record_hash": "e752eeda482614dd70ad742f59d285bd9ea49968daebcfcdeb2105ee6d60d7e8",
   "verification_type": "internal_QA_review",
@@ -10,11 +10,11 @@
   "review_note": "Original DER execution_status corrected following follow-up review (synthetic).",
   "evidence_metadata": {
     "recorded_by_reference": "reviewer-ref-2c978e5",
-    "recorded_at": "2026-08-24T17:37:17Z",
+    "recorded_at": "2026-08-25T19:32:45Z",
     "evidence_references": [
       "review-000279"
     ],
     "canonicalization_method": "der-ver-canonical-json-v0.1",
-    "record_hash": "1895fbd9a0fb4bb4cb4ca6b9264ee4adebe75c0b7ef968a042446766c419e91f"
+    "record_hash": "816d4731596687b835158aa3008d371032834fff5da9db2c2d2125e2aa50c663"
   }
 }
