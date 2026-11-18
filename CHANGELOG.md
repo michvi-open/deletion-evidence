@@ -59,6 +59,13 @@ follows [Keep a Changelog](https://keepachangelog.com/).
 
 ### Documentation
 
+- `spec/hashing.md` step 3 said keys are sorted in "code-point" order. The
+  reference implementation sorts by JavaScript string comparison, i.e. by
+  UTF-16 code units, which differs from code-point order only for some keys
+  containing characters above U+FFFF. Step 4 now says serialization is
+  ECMAScript `JSON.stringify`. The text describes the existing behaviour; the
+  canonicalization code, record format and all hashes are unchanged.
+
 - `CODE_OF_CONDUCT.md`: added an attribution section, because its enforcement
   sentence is adapted from the Contributor Covenant, version 2.1.
 

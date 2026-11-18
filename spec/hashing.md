@@ -22,14 +22,20 @@ Given a DER or VER record object:
 1. Deep-clone the record.
 2. Remove the `record_hash` field from `evidence_metadata` (it cannot be part of its
    own input).
-3. Recursively sort all object keys in strict lexicographic (code-point) order.
+3. Recursively sort all object keys in ascending order of their UTF-16 code
+   units, which is how the reference implementation's JavaScript string
+   comparison (`a < b`) orders them. This matches Unicode code-point order except
+   where two keys first differ at a character above U+FFFF and a character in the
+   range U+E000–U+FFFF; there, UTF-16 order puts the character above U+FFFF first.
    Array element order is preserved as-is — arrays are ordered data, not sorted.
-4. Serialize to JSON with:
+4. Serialize with ECMAScript `JSON.stringify` (no indentation argument), as the
+   reference implementation does. This gives:
    - no insignificant whitespace (no spaces after `:` or `,`, no line breaks),
-   - UTF-8 encoding,
-   - strings escaped per standard JSON string escaping,
-   - numbers serialized in standard JSON form (no leading `+`, no trailing zeros
-     beyond what standard `JSON.stringify` produces).
+   - strings escaped as `JSON.stringify` escapes them (for example, a lone
+     surrogate becomes a `\uXXXX` escape),
+   - numbers in `JSON.stringify` form (for example, `1.0` becomes `1`, `-0`
+     becomes `0`, `1e21` becomes `1e+21`).
+   The canonical string is UTF-8 encoded for hashing (see below).
 5. The result is the **canonical string**.
 
 ## Hash computation
