@@ -123,7 +123,10 @@ express Statement of Purpose.
 ---
 
 This dedication applies to the specification, schema, and dataset in this
-repository (`spec/`, `schema/`, `dataset/`) — see `README.md` § Licensing.
+repository (`spec/`, `schema/`, and the data files in `dataset/`) — see
+`README.md` § Licensing. `dataset/generate.js` is code and is licensed under
+`LICENSE` (Apache-2.0), as `README.md` states. Earlier versions of this
+paragraph listed all of `dataset/`; this clarification does not withdraw any
+permission already given for copies obtained under that wording.
 It does not apply to the reference implementation code, which is licensed
-under `LICENSE` (Apache-2.0). Final licensing scope is
-**FOUNDER / LEGAL APPROVAL REQUIRED**.
+under `LICENSE` (Apache-2.0).
