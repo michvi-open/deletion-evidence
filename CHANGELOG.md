@@ -3,6 +3,21 @@
 All notable changes to this project are documented here. Format loosely
 follows [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.1.3]
+
+### Changed
+
+- Security reports (`SECURITY.md`) and conduct reports (`CODE_OF_CONDUCT.md`)
+  now go to `opensource@michvi.com`, replacing `contact@michvi.com`.
+
+### Release metadata
+
+- `packages/js` is version 0.1.3.
+- 0.1.2 was tagged but not published as a release; its changes, listed below,
+  are included in 0.1.3.
+
+No change to code, schemas, specification, dataset, records or hashes.
+
 ## [0.1.2]
 
 Correctness, dataset and documentation release. The record schemas and

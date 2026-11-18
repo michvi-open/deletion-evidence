@@ -1,6 +1,6 @@
 # Deletion Evidence Record
 
-**Status: release v0.1.2 — specification and schema v0.1.0, dataset 0.1.1.**
+**Status: release v0.1.3 — specification and schema v0.1.0, dataset 0.1.1.**
 
 > "You say the data was deleted. What evidence do you have?"
 

@@ -34,7 +34,7 @@ security surface is:
 Please do not open a public GitHub issue for a security-relevant report.
 
 Security-relevant reports should be sent privately to
-`contact@michvi.com`. Please include enough detail to reproduce or assess
+`opensource@michvi.com`. Please include enough detail to reproduce or assess
 the issue, and do not include unnecessary personal data, credentials, or
 production secrets.
 

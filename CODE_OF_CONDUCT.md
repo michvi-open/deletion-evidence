@@ -22,7 +22,7 @@ This applies within all project spaces — issues, pull requests, discussions
 ## Enforcement
 
 Reports of unacceptable behavior may be sent privately to
-`contact@michvi.com`.
+`opensource@michvi.com`.
 
 Maintainers are responsible for clarifying standards and may take
 appropriate, proportionate corrective action in response to any behavior
