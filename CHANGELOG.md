@@ -3,17 +3,12 @@
 All notable changes to this project are documented here. Format loosely
 follows [Keep a Changelog](https://keepachangelog.com/).
 
-## [0.1.1] — Unreleased (release candidate)
+## [0.1.2]
 
-### Security
-
-- Reference app: validation error paths and messages, which can contain key
-  names and values from a pasted record, were inserted into the page without
-  HTML escaping, so a crafted record could run script in the Validate and
-  Chain tabs. All record-derived output is now escaped, a
-  Content-Security-Policy restricts the page to its own scripts with no
-  network access, and regression tests cover the fix. Pasting `null` into
-  the Validate tab no longer throws an error.
+Correctness, dataset and documentation release. The record schemas and
+`schema_version` (0.1.0), the specification version, and the
+canonicalization and hash rules are unchanged. Existing record hashes are
+unchanged except for the corrected dataset records listed below.
 
 ### Fixed
 
@@ -79,6 +74,22 @@ follows [Keep a Changelog](https://keepachangelog.com/).
   record is unaltered or "provably linked". A hash is not a signature:
   anyone who can edit a record can recompute it, so a match is meaningful
   only against a hash obtained independently.
+
+### Release metadata
+
+- `packages/js` is version 0.1.2.
+
+## [0.1.1] — 2026-11-17
+
+### Security
+
+- Reference app: validation error paths and messages, which can contain key
+  names and values from a pasted record, were inserted into the page without
+  HTML escaping, so a crafted record could run script in the Validate and
+  Chain tabs. All record-derived output is now escaped, a
+  Content-Security-Policy restricts the page to its own scripts with no
+  network access, and regression tests cover the fix. Pasting `null` into
+  the Validate tab no longer throws an error.
 
 No change to the schemas, record format, canonicalization, hashing, the
 dataset or the examples. Existing records and their `record_hash` values are

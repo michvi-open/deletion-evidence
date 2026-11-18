@@ -68,7 +68,7 @@ async function sealRecord(record) {
  *     (i.e. the parent has not been altered since the VER was created).
  *
  * `expected` is VER.linked_record_hash; `actual` is the recomputed parent hash.
- * In v0.1.0, `linked` compared the hashes only.
+ * Up to v0.1.1, `linked` compared the hashes only.
  *
  * @param {object} parentDER
  * @param {object} childVER
