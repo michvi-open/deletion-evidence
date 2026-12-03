@@ -3,6 +3,28 @@
 All notable changes to this project are documented here. Format loosely
 follows [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.1.5]
+
+### Changed
+
+- `LICENSE`: the copyright line now names Shikhar Jha, in place of
+  "Michvi LLP". The Apache 2.0 and CC0 1.0 licence terms are unchanged, and
+  permissions granted under earlier versions are not affected.
+- `README.md`: the attribution now reads "Deletion Evidence Record is an
+  independent open-source project initiated and maintained by Shikhar Jha,
+  with institutional support from MICHVI LLP."
+- `README.md`: the institution is referred to as "MICHVI LLP" throughout. The
+  quoted reference-app notice ("Records are not transmitted or stored by
+  Michvi.") is reproduced as the app shows it.
+
+### Release metadata
+
+- `packages/js` is version 0.1.5.
+- 0.1.4 was tagged but not published as a release; its changes, listed below,
+  are included in 0.1.5.
+
+No change to code, schemas, specification, dataset, records or hashes.
+
 ## [0.1.4]
 
 ### Changed

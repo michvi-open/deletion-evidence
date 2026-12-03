@@ -1,11 +1,11 @@
 # Deletion Evidence Record
 
-**Status: release v0.1.4 — specification and schema v0.1.0, dataset 0.1.1.**
+**Status: release v0.1.5 — specification and schema v0.1.0, dataset 0.1.1.**
 
 > "You say the data was deleted. What evidence do you have?"
 
 This project is an open-source public contribution and is separate from
-Michvi LLP's confidential advisory engagements and internal methodologies.
+MICHVI LLP's confidential advisory engagements and internal methodologies.
 
 ---
 
@@ -75,7 +75,7 @@ This project is **not**:
 - legal advice, or an audit opinion;
 - **a guarantee that deletion physically occurred** — see below;
 - a replacement for a controller's or processor's legal obligations;
-- a Michvi LLP advisory assessment tool, or any part of Michvi's
+- a MICHVI LLP advisory assessment tool, or any part of MICHVI LLP's
   confidential advisory methodology.
 
 ### The central distinction
@@ -204,7 +204,7 @@ deliberately invalid fixtures for validator testing. See
 [`dataset/manifest.json`](dataset/manifest.json) for the full index, and
 [`dataset/generate.js`](dataset/generate.js) for the (deterministic,
 reproducible) generator. **Every record is entirely synthetic** — no real
-customer data, no real personal data, no Michvi confidential material.
+customer data, no real personal data, no MICHVI LLP confidential material.
 
 The dataset is versioned separately from the schema (`dataset_version` in the
 manifest). Dataset 0.1.1 corrects chronology defects in dataset 0.1.0: 4 DERs
@@ -270,18 +270,16 @@ See [`SECURITY.md`](SECURITY.md).
 
 See [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
 
-## Relationship to Michvi LLP
+## Relationship to MICHVI LLP
 
-Michvi LLP is an independent governance advisory and research firm — **not**
+MICHVI LLP is an independent governance advisory and research firm — **not**
 a software implementation vendor. This project is an open-source public
-contribution and is separate from Michvi LLP's confidential advisory
+contribution and is separate from MICHVI LLP's confidential advisory
 engagements and internal methodologies. It is not presented, marketed, or
-sold as a Michvi product or service.
+sold as a MICHVI LLP product or service.
 
 ## Attribution and Acknowledgements
 
-Deletion Evidence Record was initiated and is maintained by Shikhar Jha as an independent open-source project.
+Deletion Evidence Record is an independent open-source project initiated and maintained by Shikhar Jha, with institutional support from [MICHVI LLP](https://michvi.com).
 
 Special acknowledgement is extended to Ashok Kumar Jha and Vinita Jha for their continued support of the work.
-
-Published with support from [Michvi LLP](https://michvi.com).
