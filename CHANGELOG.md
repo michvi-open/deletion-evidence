@@ -3,6 +3,23 @@
 All notable changes to this project are documented here. Format loosely
 follows [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.1.4]
+
+### Changed
+
+- `README.md`: the overview sentence on parent linking now says that a later
+  change to the parent shows up as a mismatch against the pinned hash, in line
+  with the qualified wording elsewhere in the README and the specification.
+- `README.md`: the npm note now says the package is marked `"private": true`,
+  instead of pointing to `RELEASE_NOTES_v0.1.0.md`. That file is kept
+  unchanged as a historical record.
+
+### Release metadata
+
+- `packages/js` is version 0.1.4.
+
+No change to code, schemas, specification, dataset, records or hashes.
+
 ## [0.1.3]
 
 ### Changed

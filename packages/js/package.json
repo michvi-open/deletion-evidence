@@ -1,6 +1,6 @@
 {
   "name": "@michvi-open/deletion-evidence",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Reference implementation for the Deletion Evidence Record (DER) / Verification Exception Record (VER) open specification: canonicalization, SHA-256 integrity hashing, schema validation, and human-readable rendering.",
   "main": "src/index.js",
   "type": "commonjs",

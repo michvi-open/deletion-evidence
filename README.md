@@ -1,6 +1,6 @@
 # Deletion Evidence Record
 
-**Status: release v0.1.3 — specification and schema v0.1.0, dataset 0.1.1.**
+**Status: release v0.1.4 — specification and schema v0.1.0, dataset 0.1.1.**
 
 > "You say the data was deleted. What evidence do you have?"
 
@@ -32,8 +32,8 @@ types:
 
 Records are cryptographically hashed (SHA-256, over a deterministic
 canonical form) so their integrity can be checked, and a VER pins the exact
-parent DER hash it refers to, so tampering with the parent after the fact is
-detectable.
+parent DER hash it refers to, so a later change to the parent shows up as a
+mismatch against that pinned hash.
 
 ## Who it is for
 
@@ -240,7 +240,7 @@ const der = require('./src/index.js');
 Zero runtime dependencies. Works in Node.js ≥20 and in browsers (via
 `globalThis.crypto.subtle`). See [`packages/js/package.json`](packages/js/package.json).
 This package is prepared for later npm publication but has **not** been
-published — see [`RELEASE_NOTES_v0.1.0.md`](RELEASE_NOTES_v0.1.0.md).
+published to npm (`"private": true` in `package.json`).
 
 ## Privacy / data minimization
 
